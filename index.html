@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Runner</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <h1>OFFLINE RUNNER</h1>
+        <p>Unser eigener Browser-Dino-Runner</p>
+      </div>
+      <button id="restartBtn">Neustart</button>
+    </header>
+
+    <section class="hud">
+      <div><span>Score</span><strong id="score">00000</strong></div>
+      <div><span>Highscore</span><strong id="highScore">00000</strong></div>
+      <div><span>Tempo</span><strong id="speed">1.0x</strong></div>
+    </section>
+
+    <section class="game-wrap">
+      <canvas id="game" width="960" height="360"></canvas>
+
+      <div id="overlay" class="overlay visible">
+        <div class="panel">
+          <div class="icon">🦖</div>
+          <h2 id="overlayTitle">Offline Runner</h2>
+          <p id="overlayText">Leertaste, Pfeil hoch oder Klick zum Springen.</p>
+          <button id="startBtn">Start</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="mobile">
+      <button id="jumpBtn">SPRINGEN</button>
+      <button id="duckBtn">DUCKEN</button>
+    </section>
+
+    <p class="hint">Leertaste / ↑ = Springen · ↓ = Ducken · P = Pause</p>
+
+    <script src="js/game.js"></script>
+  </main>
+</body>
+</html>
